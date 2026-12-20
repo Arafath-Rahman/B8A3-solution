@@ -2,7 +2,7 @@
 
 # EventHiveDB — Database Schema Documentation
 
-This document describes the PostgreSQL relational database schema for **EventHiveDB**, including all tables, columns, data types, keys, validation constraints, and entity relationships.
+This document describes the PostgreSQL relational database schema for **EventHiveDB**, including all tables, columns, data types, keys, validation constraints, and entity relationships. And it has the link of ERD diagram and 4 Viva videos.
 
 ---
 
@@ -76,10 +76,10 @@ View here: [ERD Link](https://drawsql.app/teams/mdarafathrahmankhan/diagrams/eve
 ---
 
 ## Viva Videos
-[1. Primary Key](https://drive.google.com/file/d/1pSHqjZVnkd3rtwxibCcyxaW-q8nWxfI4/view?usp=sharing)
-[2. Foreign Key](https://drive.google.com/file/d/1nqV_rzX-FFKleNue2UHFPSRQ8vDiwFzY/view?usp=sharing)
-[3. Where vs Having](https://drive.google.com/file/d/1tFab-eZX7h4LlGJoNMD0ncoCqoVli9Lp/view?usp=sharing)
-[4. Inner Join vs Left Join](https://drive.google.com/file/d/1hsPEmGelLDk181m7IPWTQb73z73PyyGv/view?usp=sharing)
+[1. Primary Key](https://drive.google.com/file/d/1pSHqjZVnkd3rtwxibCcyxaW-q8nWxfI4/view?usp=sharing) <br>
+[2. Foreign Key](https://drive.google.com/file/d/1nqV_rzX-FFKleNue2UHFPSRQ8vDiwFzY/view?usp=sharing) <br>
+[3. Where vs Having](https://drive.google.com/file/d/1tFab-eZX7h4LlGJoNMD0ncoCqoVli9Lp/view?usp=sharing) <br>
+[4. Inner Join vs Left Join](https://drive.google.com/file/d/1hsPEmGelLDk181m7IPWTQb73z73PyyGv/view?usp=sharing) <br>
 
 ---
 
