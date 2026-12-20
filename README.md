@@ -13,8 +13,8 @@ Stores account details and roles for both event organizers and attendees.
 
 | Field | Type & Constraints |
 | :--- | :--- |
-| `id` | `serial` — **PK**, `NOT NULL`, Auto-increment |
-| `name` | `varchar(250)` — Nullable, `DEFAULT NULL` |
+| `id` | `int` — **PK**, `NOT NULL` |
+| `name` | `varchar(250)` - `NOT NULL` |
 | `email` | `varchar(250)` — `UNIQUE`, `NOT NULL` |
 | `password` | `varchar(250)` — `NOT NULL` |
 | `role` | `varchar(50)` — `NOT NULL`, `DEFAULT 'attendee'`, `CHECK (role IN ('attendee', 'organizer'))` |
@@ -28,7 +28,7 @@ Stores event listings, schedules, seat capacities, pricing, and organizer owners
 
 | Field | Type & Constraints |
 | :--- | :--- |
-| `id` | `serial` — **PK**, `NOT NULL`, Auto-increment |
+| `id` | `int` — **PK**, `NOT NULL` |
 | `title` | `varchar(250)` — `NOT NULL` |
 | `description` | `varchar(250)` — `NOT NULL` |
 | `category` | `varchar(100)` — `NOT NULL` |
@@ -48,7 +48,7 @@ Acts as a transaction record and junction table linking attendees (`users`) to `
 
 | Field | Type & Constraints |
 | :--- | :--- |
-| `id` | `serial` — **PK**, `NOT NULL`, Auto-increment |
+| `id` | `int` — **PK**, `NOT NULL` |
 | `event_id` | `integer` — **FK** (`events.id`), `NOT NULL` |
 | `attendee_id` | `integer` — **FK** (`users.id`), `NOT NULL` |
 | `tickets_booked` | `integer` — `NOT NULL`, `CHECK (tickets_booked > 0)` |
@@ -76,10 +76,10 @@ View here: [ERD Link](https://drawsql.app/teams/mdarafathrahmankhan/diagrams/eve
 ---
 
 ## Viva Videos
-[1. Primary Key](https://drive.google.com/file/d/1pSHqjZVnkd3rtwxibCcyxaW-q8nWxfI4/view?usp=sharing) <br>
-[2. Foreign Key](https://drive.google.com/file/d/1nqV_rzX-FFKleNue2UHFPSRQ8vDiwFzY/view?usp=sharing) <br>
-[3. Where vs Having](https://drive.google.com/file/d/1tFab-eZX7h4LlGJoNMD0ncoCqoVli9Lp/view?usp=sharing) <br>
-[4. Inner Join vs Left Join](https://drive.google.com/file/d/1hsPEmGelLDk181m7IPWTQb73z73PyyGv/view?usp=sharing) <br>
+1. [Primary Key](https://drive.google.com/file/d/1pSHqjZVnkd3rtwxibCcyxaW-q8nWxfI4/view?usp=sharing) <br>
+2. [Foreign Key](https://drive.google.com/file/d/1nqV_rzX-FFKleNue2UHFPSRQ8vDiwFzY/view?usp=sharing) <br>
+3. [Where vs Having](https://drive.google.com/file/d/1tFab-eZX7h4LlGJoNMD0ncoCqoVli9Lp/view?usp=sharing) <br>
+4. [Inner Join vs Left Join](https://drive.google.com/file/d/1hsPEmGelLDk181m7IPWTQb73z73PyyGv/view?usp=sharing) <br>
 
 ---
 
