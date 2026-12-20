@@ -68,7 +68,18 @@ Acts as a transaction record and junction table linking attendees (`users`) to `
 | **Event receives bookings** | **1:N** (`events.id` → `bookings.event_id`) / **N:1** — One event can receive zero or more bookings; each booking is for one event. |
 | **Event attendance** | **M:N** (`users` ↔ `bookings` ↔ `events`) — Resolved via `bookings`: a user can attend many events, and an event can have many attendees. |
 
+---
 
 ## Entity-Relationship Diagram (DrawSQL)
 View here: [ERD Link](https://drawsql.app/teams/mdarafathrahmankhan/diagrams/eventhivedb-schema-2)
+
+---
+
+## Viva Videos
+[1. Primary Key](https://drive.google.com/file/d/1pSHqjZVnkd3rtwxibCcyxaW-q8nWxfI4/view?usp=sharing)
+[2. Foreign Key](https://drive.google.com/file/d/1nqV_rzX-FFKleNue2UHFPSRQ8vDiwFzY/view?usp=sharing)
+[3. Where vs Having](https://drive.google.com/file/d/1tFab-eZX7h4LlGJoNMD0ncoCqoVli9Lp/view?usp=sharing)
+[4. Inner Join vs Left Join](https://drive.google.com/file/d/1hsPEmGelLDk181m7IPWTQb73z73PyyGv/view?usp=sharing)
+
+---
 
